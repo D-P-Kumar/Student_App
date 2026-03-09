@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>View Students</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="logo">StudentApp</div>
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="students.html" class="active">View Students</a></li>
+            <li><a href="update.html">Manage</a></li>
+        </ul>
+    </nav>
+    <div class="container-wide">
+        <div class="table-card">
+            <h2>Registered Students</h2>
+            <div class="search-bar">
+                <input type="text" id="searchInput" placeholder="Search by name, email, or course...">
+            </div>
+            <div class="table-responsive">
+                <table id="studentsTable">
+                    <thead>
+                        <tr>
+                            <th>ID</th>
+                            <th>Name</th>
+                            <th>Email</th>
+                            <th>Phone</th>
+                            <th>Course</th>
+                        </tr>
+                    </thead>
+                    <tbody id="studentData">
+                        <!-- Data will be populated here via JS -->
+                    </tbody>
+                </table>
+            </div>
+            <p id="noDataMessage" class="message" style="display:none; text-align:center;">No students found.</p>
+        </div>
+    </div>
+    <script src="js/viewStudents.js"></script>
+</body>
+</html>
